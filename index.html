@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jesandro De Guzman — Portfolio</title>
-<meta name="claude:search" content="A personal portfolio for an IT team lead, systems developer, network engineer and technical support specialist, showing four in-house business systems: a call-center CRM with a built-in softphone, a GSM gateway monitor, a PDF password protector and a company intranet. Dark black and crimson design with an animated intro, scroll reveals, 3D tilt cards and animated product mock-ups. Also known as a personal website, resume site or showcase.">
+<meta name="claude:search" content="A personal portfolio for an IT team lead, systems developer, network engineer and technical support specialist, showing seven in-house systems, showing four in-house business systems: a call-center CRM with a built-in softphone, a GSM gateway monitor, a PDF password protector and a company intranet. Dark black and crimson design with an animated intro, scroll reveals, 3D tilt cards and animated product mock-ups. Also known as a personal website, resume site or showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -134,7 +134,7 @@ body.go .pic img{transform:scale(1)}
 <div class="btns"><a class="btn p mag" href="#work">View my work <span>→</span></a><a class="btn g mag" href="#contact">Let's talk</a></div>
 </div>
 <div class="pic" id="pic"><div class="bk" id="bk">JDG</div><div class="ring"></div><div class="fr"><img src="img/hero.jpg" alt="Jesandro De Guzman in a black tuxedo, arms crossed"><div class="nm"><small>IT Team Lead · Systems Developer</small>Jesandro De Guzman</div></div>
-<div class="badge b1"><b>5</b>systems in production</div>
+<div class="badge b1"><b>6</b>systems in production</div>
 <div class="badge b2"><b>500</b>seat call center CRM</div></div>
 </div><div class="scroll-hint"></div></header>
 
@@ -183,7 +183,7 @@ section{position:relative;padding:clamp(80px,12vw,140px) 0}
 @media(max-width:880px){.pj{grid-template-columns:1fr}.pj:nth-child(even) .vis{order:0}.scr,.pj:nth-child(even) .scr{transform:none}}
 </style>
 <section id="work"><div class="wrap">
-<div class="hd rv"><div><small>Selected work</small><h2>Five systems, built from scratch and running in production.</h2></div><p>Each one was designed around a real operational problem — and deployed across a multi-branch network I also maintain.</p></div>
+<div class="hd rv"><div><small>Selected work</small><h2>Seven systems built from scratch — six already running in production.</h2></div><p>Each one was designed around a real operational problem — and deployed across a multi-branch network I also maintain.</p></div>
 
 <style>
 .crm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
@@ -292,6 +292,29 @@ section{position:relative;padding:clamp(80px,12vw,140px) 0}
 <div class="pft"><span class="pdot"></span>Search finished · <b id="pms">0.04s</b> · 408,849 scanned</div></div></div></div>
 <div class="shots"><button class="shot" data-src="img/shots/pis-login.jpg" data-cap="Client Information System — login"><img src="img/shots/pis-login.jpg" alt="Client Information System — login" loading="lazy"><span>Client Information System — login</span></button><button class="shot" data-src="img/shots/pis-records.jpg" data-cap="Client Information System — client records (masked)"><img src="img/shots/pis-records.jpg" alt="Client Information System — client records (sample data)" loading="lazy"><span>Client Information System — client records (sample data)</span></button></div>
 </article>
+<article class="pj rv"><span class="bign" aria-hidden="true">06</span>
+<div><span class="no">06 — PBX operations</span><h3>Issabel Storage Monitor</h3>
+<p class="lead">A live dashboard that watches the call-recording storage on the PBX servers, so the disks never fill up and stop recordings without warning.</p>
+<ul><li>Storage used, free space and recording-drive status for every PBX node</li><li>Warning at 80% and critical at 90%, with nodes flagged the moment they cross</li><li>Storage trend chart from reports sent by an agent every 5 minutes</li><li>Dashboard refreshes itself every 30 seconds; light and dark mode</li></ul>
+<div class="chips"><span>Issabel / Asterisk</span><span>Linux agents</span><span>PHP</span><span>Monitoring</span></div></div>
+<div class="vis"><div class="scr"><div class="top"><i></i><i></i><i></i><em>storage-monitor / overview</em></div><div class="bd stm">
+<div class="stt"><div><small>Monitored servers</small><b>2</b></div><div><small>Needs attention</small><b>0</b></div><div><small>Refreshes in</small><b><span id="scd">30</span>s</b></div></div>
+<div class="sns"><div class="sn"><div class="snh"><b>PBX Node 01</b><em>Normal</em></div><div class="snb"><svg viewBox="0 0 80 80" class="gauge" style="--v:14"><circle cx="40" cy="40" r="32"/><circle cx="40" cy="40" r="32" class="gv"/></svg><div><small>Storage used</small><strong><span class="gp" data-p="14">0</span>%</strong><small>639.8 GB free</small></div></div><svg viewBox="0 0 200 44" class="spark" preserveAspectRatio="none"><path d="M0 30 L200 30" class="th"/><path class="sl" d="M0 35 C40 34,70 33,100 32 S160 31,200 30"/></svg><div class="snf"><span class="pdot"></span>Recording drive connected</div></div><div class="sn"><div class="snh"><b>PBX Node 02</b><em>Normal</em></div><div class="snb"><svg viewBox="0 0 80 80" class="gauge" style="--v:47"><circle cx="40" cy="40" r="32"/><circle cx="40" cy="40" r="32" class="gv"/></svg><div><small>Storage used</small><strong><span class="gp" data-p="47">0</span>%</strong><small>747.7 GB free</small></div></div><svg viewBox="0 0 200 44" class="spark" preserveAspectRatio="none"><path d="M0 30 L200 30" class="th"/><path class="sl" d="M0 29 C40 28,70 27,100 26 S160 25,200 24"/></svg><div class="snf"><span class="pdot"></span>Recording drive connected</div></div></div></div></div></div>
+<div class="shots"><button class="shot" data-src="img/shots/storage-dashboard.jpg" data-cap="Storage Monitor — PBX storage overview"><img src="img/shots/storage-dashboard.jpg" alt="Storage Monitor — PBX storage overview" loading="lazy"><span>Storage Monitor — PBX storage overview</span></button><button class="shot" data-src="img/shots/storage-login.jpg" data-cap="Storage Monitor — login"><img src="img/shots/storage-login.jpg" alt="Storage Monitor — login" loading="lazy"><span>Storage Monitor — login</span></button></div>
+</article>
+<article class="pj rv"><span class="bign" aria-hidden="true">07</span>
+<div><span class="no">07 — AI voice <i class="wip">In progress</i></span><h3>Voxen — AI Calling Workspace</h3>
+<p class="lead">A workspace for automated reminder calls with a natural Filipino AI voice — upload a list, write the message, pick a voice, and let the PBX place the calls.</p>
+<ul><li>One-time CSV upload of recipients; nothing is kept as an address book</li><li>Checks the list for missing names, invalid PH mobile numbers and duplicates</li><li>Reminder scripts with a {name} placeholder filled in for each person</li><li>Natural Filipino voice preview before a campaign goes out</li><li>Drafts never place calls; calling switches on once the PBX link is connected</li></ul>
+<div class="chips"><span>Voice AI</span><span>PBX integration</span><span>PHP / MySQL</span><span>Campaigns</span></div></div>
+<div class="vis"><div class="scr"><div class="top"><i></i><i></i><i></i><em>voxen / new campaign</em></div><div class="bd vx">
+<div class="vxs" id="vxs"><span>Upload</span><span>Review</span><span>Message</span><span>Voice</span><span>Draft</span></div>
+<div class="vxm"><small>Message</small><p>Hi <b id="vxn">Juan</b>, this is a friendly reminder about your schedule tomorrow. Salamat po!</p></div>
+<div class="vxv"><div class="vxa">♪</div><div><b>Filipino voice · Natural</b><small id="vxt">Previewing…</small></div><div class="vxw" id="vxw"></div></div>
+<div class="vxc"><div><small>Recipients</small><b>248</b></div><div><small>Flagged</small><b class="w">3</b></div><div><small>Status</small><b>Draft</b></div></div>
+</div></div></div>
+<div class="shots"><button class="shot" data-src="img/shots/voxen-dashboard.jpg" data-cap="Voxen — workspace overview"><img src="img/shots/voxen-dashboard.jpg" alt="Voxen — workspace overview" loading="lazy"><span>Voxen — workspace overview</span></button><button class="shot" data-src="img/shots/voxen-login.jpg" data-cap="Voxen — sign in"><img src="img/shots/voxen-login.jpg" alt="Voxen — sign in" loading="lazy"><span>Voxen — sign in</span></button></div>
+</article>
 <p style="font-size:13px;color:#ffffff55;margin:8px 0 0">Animated screens are illustrations. Screenshots are from the real systems, with client and company details removed or replaced with sample data.</p>
 </div></section>
 
@@ -311,7 +334,7 @@ section{position:relative;padding:clamp(80px,12vw,140px) 0}
 @media(max-width:720px){.stg{grid-template-columns:repeat(2,minmax(0,1fr))}.stg div:nth-child(2){border-right:0}.stg div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 </style>
 <section id="stats"><div class="wrap"><div class="stg rv">
-<div><b><span class="cnt" data-n="5">0</span></b><span>Production systems built</span></div>
+<div><b><span class="cnt" data-n="6">0</span></b><span>Production systems built</span></div>
 <div><b><span class="cnt" data-n="500">0</span><em>+</em></b><span>Agent seats the CRM is designed for</span></div>
 <div><b><span class="cnt" data-n="4">0</span></b><span>Office sites connected</span></div>
 <div><b><span class="cnt" data-n="0">0</span></b><span>Files kept by the PDF Protector</span></div>
@@ -812,5 +835,58 @@ tt.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
  #roles{padding-bottom:0}
 }
 </style>
+
+<style>
+.wip{font-style:normal;font-size:11px;font-weight:700;margin-left:8px;padding:3px 9px;border-radius:99px;background:#ffb02022;color:#ffc65c;border:1px solid #ffb02055;vertical-align:2px}
+.stm{display:grid;gap:10px}
+.stt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stt>div{border-radius:12px;background:#ffffff07;padding:10px 12px}
+.stt small,.sn small{display:block;color:#ffffff66;font-size:10px}
+.stt b{font:700 18px Sora;color:#fff}
+.sns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sn{border-radius:14px;background:#ffffff07;padding:12px;border-top:2px solid #2fd56b}
+.snh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.snh b{color:#fff;font-size:12px}.snh em{font-style:normal;font-size:10px;padding:2px 8px;border-radius:99px;background:#2fd56b22;color:#5fe58e}
+.snb{display:flex;gap:10px;align-items:center}
+.gauge{width:62px;height:62px;flex:none;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke:#ffffff14;stroke-width:8}
+.gauge .gv{stroke:#2fd56b;stroke-linecap:round;stroke-dasharray:201;stroke-dashoffset:201;transition:stroke-dashoffset 1.8s cubic-bezier(.16,1,.3,1) .3s}
+.stm.go .gv{stroke-dashoffset:calc(201 - 201 * var(--v) / 100)}
+.snb strong{font:800 24px Sora;color:#fff;display:block;line-height:1.1}
+.spark{width:100%;height:40px;margin-top:8px}
+.spark .th{stroke:#e0172f88;stroke-dasharray:4 4;stroke-width:1;fill:none}
+.spark .sl{stroke:#2fd56b;stroke-width:2;fill:none;stroke-dasharray:260;stroke-dashoffset:260;transition:stroke-dashoffset 2s ease .6s}
+.stm.go .spark .sl{stroke-dashoffset:0}
+.snf{display:flex;gap:6px;align-items:center;font-size:10px;color:#ffffff88;margin-top:4px}
+.vx{display:grid;gap:10px}
+.vxs{display:flex;gap:4px}
+.vxs span{flex:1;text-align:center;font-size:10px;padding:7px 2px;border-radius:8px;background:#ffffff07;color:#ffffff66;transition:background .4s,color .4s}
+.vxs span.on{background:#e0172f;color:#fff}.vxs span.done{background:#e0172f33;color:#ffb3bb}
+.vxm{border-radius:12px;background:#ffffff07;padding:10px 12px}
+.vxm small,.vxc small{display:block;color:#ffffff66;font-size:10px}
+.vxm p{margin:4px 0 0;color:#e6dcdd;font-size:12px;line-height:1.5}
+.vxm b{color:#fff;background:#e0172f33;padding:1px 6px;border-radius:5px;transition:opacity .3s}
+.vxv{display:flex;align-items:center;gap:10px;border-radius:12px;background:linear-gradient(90deg,#2a0b10,#1a0d10);padding:10px 12px;border:1px solid #e0172f44}
+.vxa{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;flex:none;box-shadow:0 0 0 0 #e0172f88;animation:ping 1.6s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px #e0172f00}100%{box-shadow:0 0 0 0 #e0172f00}}
+.vxv b{color:#fff;font-size:12px;display:block}.vxv small{color:#ffffff77;font-size:10px}
+.vxw{margin-left:auto;display:flex;gap:2px;align-items:center;height:28px}
+.vxw i{width:3px;height:26px;border-radius:2px;background:#ff6b7a;transform:scaleY(.2);animation:wv 1.1s ease-in-out infinite}
+.vxc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.vxc>div{border-radius:12px;background:#ffffff07;padding:9px 12px}
+.vxc b{font:700 16px Sora;color:#fff}.vxc b.w{color:#ffc65c}
+@media(max-width:600px){.sns{grid-template-columns:1fr}.vxs span{font-size:9px}}
+</style>
+<script>
+{
+const st=document.querySelector('.stm');if(st){new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){st.classList.add('go');o.disconnect();
+ st.querySelectorAll('.gp').forEach(g=>{const n=+g.dataset.p,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1600);g.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}},{threshold:.3}).observe(st);
+ let c=30;setInterval(()=>{c=c<=1?30:c-1;const e=document.getElementById('scd');if(e)e.textContent=c},1000)}
+const w=document.getElementById('vxw');if(w){w.innerHTML=Array.from({length:14},(_,i)=>`<i style="animation-delay:${(i*.09)%1.1}s"></i>`).join('');
+ const steps=[...document.querySelectorAll('#vxs span')],names=['Juan','Maria','Jose','Ana'],nm=document.getElementById('vxn');let k=0,j=0;
+ const tick=()=>{steps.forEach((s,i)=>{s.classList.toggle('on',i===k);s.classList.toggle('done',i<k)});k=(k+1)%steps.length};tick();setInterval(tick,1600);
+ setInterval(()=>{nm.style.opacity=0;setTimeout(()=>{nm.textContent=names[j=(j+1)%names.length];nm.style.opacity=1},300)},2400)}
+}
+</script>
 </body>
 </html>
