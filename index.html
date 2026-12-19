@@ -431,7 +431,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 <div id="toast">Email copied</div>
 <div class="giant" id="giant" aria-hidden="true"><i style="--i:0">J</i><i style="--i:1">E</i><i style="--i:2">S</i><i style="--i:3">A</i><i style="--i:4">N</i><i style="--i:5">D</i><i style="--i:6">R</i><i style="--i:7">O</i></div>
-<footer><div class="wrap"><span>© 2026 Jesandro De Guzman</span><span class="flinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#top">Back to top ↑</a></span><span>Designed and built by hand — no templates.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Jesandro De Guzman</span><span class="flinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#top">Back to top ↑</a></span></div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -490,7 +490,7 @@ $('#feed').innerHTML=posts.map(([t,m,a])=>`<div class="post"><div class="th"></d
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
  if(t.querySelector('#feed'))$$('.post').forEach((p,i)=>setTimeout(()=>p.classList.add('in'),300+i*180));
- t.querySelectorAll('.cnt').forEach(c=>{const n=+c.dataset.n,t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/1600);c.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.15});
+ t.querySelectorAll('.cnt').forEach(c=>{const n=+c.dataset.n,t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/1600);c.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
 $$('.rv').forEach(el=>io.observe(el));
 
 const nav=$('#nav'),prog=$('#prog');
@@ -799,5 +799,18 @@ addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(upd)}},{passive:
 tt.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 }
 </script>
+<style>
+@media(max-width:720px){
+ .pj.rv{transform:translateY(40px);clip-path:none;transition:opacity .8s,transform .9s cubic-bezier(.16,1,.3,1)}
+ .pj.rv.in{transform:none}
+ #walk{height:auto;padding:30px 0 10px}
+ #walk .stg2{position:relative;height:auto;display:block;overflow:visible;background:radial-gradient(ellipse 80% 50% at 50% 35%,#3a0509,transparent 70%)}
+ #walk .stg2::after,#walk .big,#walk .scan{display:none}
+ #walk img{display:block;height:auto;width:100%;max-width:460px;margin:0 auto;transform:none;-webkit-mask:linear-gradient(180deg,#000 70%,transparent);mask:linear-gradient(180deg,#000 70%,transparent)}
+ #walk .cap{position:relative;left:auto;right:auto;bottom:auto;opacity:1;transform:none;padding:0 20px;margin-top:-70px}
+ section{padding:60px 0}
+ #roles{padding-bottom:0}
+}
+</style>
 </body>
 </html>
