@@ -132,7 +132,6 @@ body.go .pic img{transform:scale(1)}
 <div class="btns"><a class="btn p mag" href="#work">View my work <span>→</span></a><a class="btn g mag" href="#contact">Let's talk</a></div>
 </div>
 <div class="pic" id="pic"><div class="bk" id="bk">SDG</div><div class="ring"></div><div class="fr"><img src="img/hero.jpg" alt="Sandro De Guzman in a black tuxedo, arms crossed"><div class="nm"><small>IT Team Lead · Systems Developer</small>Sandro De Guzman</div></div>
-<a class="spin" href="#contact" aria-label="Available for projects — contact"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text textLength="286" lengthAdjust="spacingAndGlyphs"><textPath href="#cp" textLength="286">AVAILABLE FOR PROJECTS · LET'S TALK · </textPath></text></svg><b>↗</b></a>
 <div class="badge b1"><b>5</b>systems in production</div>
 <div class="badge b2"><b>500</b>seat call center CRM</div></div>
 </div><div class="scroll-hint"></div></header>
@@ -144,7 +143,7 @@ body.go .pic img{transform:scale(1)}
 .mq span::after{content:"";width:9px;height:9px;background:var(--red);transform:rotate(45deg)}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<div class="mq"><div class="t" id="mq"></div></div>
+<div class="tapes" aria-hidden="true"><div class="tape t1"><div class="tt" id="mq"></div></div><div class="tape t2"><div class="tt" id="mq2"></div></div></div>
 
 <style>
 section{position:relative;padding:clamp(80px,12vw,140px) 0}
@@ -284,7 +283,11 @@ section{position:relative;padding:clamp(80px,12vw,140px) 0}
 <p class="lead">A secure records system that holds and searches hundreds of thousands of client records — fast lookups by name or mobile number for the whole team.</p>
 <ul><li>Handles 400,000+ records with instant search by name or mobile number</li><li>Bulk upload, delete-by-file and single client entry</li><li>Role-based user accounts with login logs and search reports</li><li>Live database storage meter and one-click CSV export</li><li>Light and dark mode</li></ul>
 <div class="chips"><span>PHP / MySQL</span><span>Large datasets</span><span>Audit logs</span><span>Role-based access</span></div></div>
-<div class="vis"><div class="scr"><div class="top"><i></i><i></i><i></i><em>client-information-system / records</em></div><img src="img/shots/pis-records.jpg" alt="Client Information System records screen" style="display:block;width:100%" loading="lazy"></div></div>
+<div class="vis"><div class="scr"><div class="top"><i></i><i></i><i></i><em>client-information-system / records</em></div><div class="bd pis">
+<div class="pst"><div><small>Total records</small><b id="pcnt">408,849</b></div><div><small>Database</small><b>125.8 GB</b><i class="pbar"><i></i></i></div></div>
+<div class="psr"><span id="pq"></span><i class="car"></i><em>Search</em></div>
+<div class="ptb"><div class="pr" style="--d:0.0s"><b>J*** D*** C***</b><span>09•• ••• ••••</span><span>j•••••@•••.com</span><em class="">Active</em></div><div class="pr" style="--d:0.12s"><b>M**** S*****</b><span>09•• ••• ••••</span><span>m•••••@•••.com</span><em class="w">Updated</em></div><div class="pr" style="--d:0.24s"><b>J*** R****</b><span>09•• ••• ••••</span><span>j•••••@•••.com</span><em class="">Active</em></div><div class="pr" style="--d:0.36s"><b>A** G*****</b><span>09•• ••• ••••</span><span>a•••••@•••.com</span><em class="">Active</em></div><div class="pr" style="--d:0.48s"><b>M*** V******</b><span>09•• ••• ••••</span><span>m•••••@•••.com</span><em class="w">New</em></div></div>
+<div class="pft"><span class="pdot"></span>Search finished · <b id="pms">0.04s</b> · 408,849 scanned</div></div></div></div>
 <div class="shots"><button class="shot" data-src="img/shots/pis-login.jpg" data-cap="Client Information System — login"><img src="img/shots/pis-login.jpg" alt="Client Information System — login" loading="lazy"><span>Client Information System — login</span></button><button class="shot" data-src="img/shots/pis-records.jpg" data-cap="Client Information System — client records (masked)"><img src="img/shots/pis-records.jpg" alt="Client Information System — client records (sample data)" loading="lazy"><span>Client Information System — client records (sample data)</span></button></div>
 </article>
 <p style="font-size:13px;color:#ffffff55;margin:8px 0 0">Animated screens are illustrations. Screenshots are from the real systems, with client and company details removed or replaced with sample data.</p>
@@ -446,7 +449,7 @@ const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 setTimeout(()=>{$('#intro').classList.add('done');setTimeout(()=>document.body.classList.add('go'),rm?0:550)},rm?0:1500);
 $$('.hd h2').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*45}ms">${w}</span>`).join(' ')});
 
-const tech=['Web Applications','CRM Systems','WebRTC Softphones','PBX & SIP','GSM Gateways','pfSense Firewalls','Multi-branch Networks','Intranets','PDF Security','Passkey Login','Server Deployment','System Monitoring'];
+const tech=['CRM Systems','Intranets','Network Engineering','VoIP & PBX','Technical Support','Security','System Monitoring','Web Apps'];
 $('#mq').innerHTML=[...tech,...tech].map(t=>`<span>${t}</span>`).join('');
 
 const ic={lead:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/>',support:'<path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="2.5" y="13" width="4" height="6" rx="1.5"/><rect x="17.5" y="13" width="4" height="6" rx="1.5"/><path d="M19.5 19c0 1.7-2 2.5-5.5 2.5"/>',code:'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>',phone:'<path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/>',net:'<rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/>',shield:'<path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/>',server:'<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 7h.01M7 18h.01"/>',ui:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 20V9"/>'};
@@ -695,6 +698,55 @@ body.go .pic .fr::before,.apic.in::before,.pj.in .shot::after{transform:scaleX(0
 <script>
 {const rt=document.getElementById('rt');if(rt&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const n=rt.children.length-1;let i=0;
 setInterval(()=>{i++;rt.style.transition='';rt.style.transform=`translateY(${-i*1.6}em)`;if(i===n)setTimeout(()=>{rt.style.transition='none';rt.style.transform='translateY(0)';i=0},850)},2400)}}
+</script>
+
+<style>
+.pis{display:grid;gap:10px;min-height:300px}
+.pst{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pst>div{border-radius:12px;background:#ffffff07;padding:10px 12px}
+.pst small{display:block;color:#ffffff66;font-size:10px}
+.pst b{font:700 18px Sora;color:#fff}
+.pbar{display:block;height:5px;border-radius:3px;background:#ffffff12;margin-top:6px;overflow:hidden}
+.pbar i{display:block;height:100%;width:14%;background:linear-gradient(90deg,#2fd56b,#5fe58e);border-radius:3px;animation:pbar 6s ease-in-out infinite}
+@keyframes pbar{50%{width:22%}}
+.psr{display:flex;align-items:center;gap:2px;border-radius:10px;border:1px solid #ffffff1a;background:#0c0809;padding:8px 8px 8px 12px;color:#fff;font-size:12px;min-height:38px}
+.psr .car{width:1.5px;height:14px;background:var(--red2);animation:blink 1s steps(1) infinite}
+.psr em{margin-left:auto;font-style:normal;background:var(--red);padding:5px 12px;border-radius:7px;font-weight:600}
+@keyframes blink{50%{opacity:0}}
+.ptb{display:grid;gap:5px}
+.pr{display:grid;grid-template-columns:1.1fr 1fr 1.2fr auto;gap:8px;align-items:center;padding:8px 10px;border-radius:9px;background:#ffffff07;color:#d6cccd;font-size:11px;opacity:0;transform:translateX(24px);transition:opacity .5s,transform .6s cubic-bezier(.16,1,.3,1),background .4s,box-shadow .4s;transition-delay:var(--d)}
+.pr b{color:#fff;font-weight:600}
+.pr span{color:#ffffff88;white-space:nowrap;overflow:hidden}
+.pr em{font-style:normal;font-size:10px;padding:2px 8px;border-radius:99px;background:#2fd56b22;color:#5fe58e}.pr em.w{background:#ffb02022;color:#ffc65c}
+.pis.go .pr{opacity:1;transform:none}
+.pr.hit{background:#e0172f26;box-shadow:inset 0 0 0 1px #e0172f88}
+.pft{font-size:11px;color:#ffffff77;display:flex;align-items:center;gap:6px}
+.pft b{color:#5fe58e}
+.pdot{width:7px;height:7px;border-radius:50%;background:#2fd56b;box-shadow:0 0 10px #2fd56b}
+@media(max-width:600px){.pr{grid-template-columns:1fr auto}.pr span{display:none}}
+.tapes{position:relative;height:clamp(170px,18vw,230px);overflow:hidden;margin:10px 0}
+.tape{position:absolute;left:-6%;right:-6%;top:50%;padding:clamp(12px,1.4vw,18px) 0;overflow:hidden}
+.tape.t1{background:linear-gradient(90deg,#b30f22,var(--red) 50%,#b30f22);transform:translateY(-50%) rotate(-3.5deg);z-index:2;box-shadow:0 24px 60px -12px #e0172f99,inset 0 1px 0 #ffffff40}
+.tape.t2{background:#140d10;border-block:1px solid #ffffff14;transform:translateY(-50%) rotate(3deg)}
+.tt{display:flex;align-items:center;gap:clamp(24px,3vw,44px);width:max-content;will-change:transform}
+.tt span{display:flex;align-items:center;gap:clamp(24px,3vw,44px);font:800 clamp(24px,3.4vw,46px)/1 Sora;white-space:nowrap;letter-spacing:-.01em}
+.t1 .tt span{color:#fff}
+.t1 .tt span::after{content:"✦";font-size:.6em;color:#2a0308}
+.t2 .tt span{color:transparent;-webkit-text-stroke:1.2px #ffffffaa}
+.t2 .tt span::after{content:"✦";font-size:.55em;color:var(--red);-webkit-text-stroke:0}
+</style>
+<script>
+{
+const box=document.querySelector('.pis');if(box){const q=document.getElementById('pq'),rows=[...box.querySelectorAll('.pr')],ms=document.getElementById('pms');
+const words=['Juan D','0917','Maria S','Jose R'];let w=0;
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){box.classList.add('go');io.disconnect();run()}},{threshold:.3});io.observe(box);
+const run=()=>{const t=words[w++%words.length];let k=0;q.textContent='';rows.forEach(r=>r.classList.remove('hit'));
+ const ty=setInterval(()=>{q.textContent=t.slice(0,++k);if(k>=t.length){clearInterval(ty);setTimeout(()=>{rows[(w*2)%rows.length].classList.add('hit');ms.textContent=(Math.random()*.05+.02).toFixed(2)+'s';setTimeout(run,2200)},350)}},110)};}
+const m2=document.getElementById('mq2'),m1=document.getElementById('mq');
+if(m2&&m1){m2.innerHTML=['IT Team Lead','Systems Developer','Network Engineer','Technical Support','Built in-house','Run in production'].map(t=>`<span>${t}</span>`).join('').repeat(2);
+ let x2=0,lastY=scrollY,v=0;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(!rm){const loop=()=>{const d=scrollY-lastY;lastY=scrollY;v+=(d-v)*.1;const w=m2.scrollWidth/2;x2+=1+Math.abs(v)*.3;if(x2>=w)x2-=w;m2.style.transform=`translate3d(${x2-w}px,0,0)`;requestAnimationFrame(loop)};loop()}}
+}
 </script>
 </body>
 </html>
